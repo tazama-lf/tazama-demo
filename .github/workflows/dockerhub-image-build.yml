@@ -22,6 +22,7 @@ on:
 
 jobs:
   push_to_registry:
+    environment: protected
     if: github.actor != 'dependabot[bot]' && github.actor != 'dependabot-preview[bot]'
     name: Push Docker image to Docker Hub
     runs-on: ubuntu-latest
